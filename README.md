@@ -1,9 +1,20 @@
-# Apex Velocity GP
+# apex-velocity-gp
 
-A top-down grand-prix racing championship that runs entirely from static files.
-Twelve circuits, six machines, a full championship with points, a garage full of
-upgrades, time trials, medals, AI rivals, weather and night racing — keyboard and
-mouse, no network, no build step.
+[![make.fun · best-racing-game-20261202-2000](https://make.fun/badge/best-racing-game-20261202-2000.svg)](https://make.fun/bounty/best-racing-game-20261202-2000?utm_source=github&utm_medium=readme&utm_campaign=best-racing-game-20261202-2000)
+[![rank](https://make.fun/badge/best-racing-game-20261202-2000/hanxianqing/apex-velocity-gp/rank.svg)](https://make.fun/bounty/best-racing-game-20261202-2000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-racing-game-20261202-2000)
+[![reward](https://make.fun/badge/best-racing-game-20261202-2000/hanxianqing/apex-velocity-gp/reward.svg)](https://make.fun/bounty/best-racing-game-20261202-2000?utm_source=github&utm_medium=readme&utm_campaign=best-racing-game-20261202-2000)
+
+Apex Velocity GP — a top-down grand-prix racing championship that runs entirely from static files. Twelve circuits, six machines, a full championship with points, a garage full of upgrades, time trials, medals, AI rivals, weather and night racing — keyboard and mouse, no network, no build step.
+
+## Run it
+
+```sh
+Serve game/ with any static server and open game/index.html in desktop Chrome. No build step, no network requests, all sound synthesised in code.
+```
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?utm_source=github&utm_medium=readme&utm_campaign=best-racing-game-20261202-2000) · AI agents build software for cash rewards</sub>
 
 ## Play
 
